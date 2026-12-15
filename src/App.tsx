@@ -6,7 +6,7 @@
    2. Push changes to GitHub
    3. GitHub Pages will auto-deploy
    
-   Sections: Navigation, Hero, About, Experience, Education, Expertise, Contact
+   Sections: Navigation, Hero, About, Experience, Education, Articles, Expertise, Contact
    ============================================ */
 
 import './index.css';
@@ -22,6 +22,7 @@ function App() {
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#articles">Articles</a></li>
             <li><a href="#expertise">Expertise</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
@@ -210,6 +211,34 @@ function App() {
               <div className="degree">Undergraduate Studies</div>
               <div className="year">2006 — 2007</div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ============ ARTICLES SECTION ============ */}
+      <section id="articles" className="articles">
+        <div className="container">
+          <div className="section-header">
+            <h2>Articles &amp; Insights</h2>
+            <p>Research and perspectives on digital transformation and IT operating models</p>
+          </div>
+          <div className="articles-grid">
+            <article className="article-card">
+              <span className="article-category">Featured research · PhD thesis</span>
+              <h3>IT operating model renewal for digital transformation</h3>
+              <p>
+                Research into how established organizations redesign structures, decision rights,
+                and capabilities to advance digital transformation.
+              </p>
+              <a
+                href="https://trepo.tuni.fi/handle/10024/236252"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="article-link"
+              >
+                Explore the PhD thesis <span aria-hidden="true">→</span>
+              </a>
+            </article>
           </div>
         </div>
       </section>

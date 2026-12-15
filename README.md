@@ -22,6 +22,7 @@ All content is in **`src/App.tsx`** — just edit the text directly:
 | **About** | Bio paragraphs, highlight cards (years, industries, etc.) |
 | **Experience** | Timeline items (dates, titles, companies, descriptions) |
 | **Education** | Education cards (institution, degree, year) |
+| **Articles** | Featured research and article links |
 | **Expertise** | Expertise cards (title, description) |
 | **Contact** | Links (LinkedIn, thesis, university) |
 
@@ -54,7 +55,7 @@ Edit the CSS variables at the top of `src/index.css`:
 
 - **Style**: Executive / Senior Leadership aesthetic
 - **Typography**: Playfair Display (headings) + Inter (body)
-- **Colors**: Dark navy + gold accents
+- **Colors**: Light backgrounds, navy text, and gold accents
 - **Responsive**: Works on all devices
 
 ## 🛠 Tech Stack
